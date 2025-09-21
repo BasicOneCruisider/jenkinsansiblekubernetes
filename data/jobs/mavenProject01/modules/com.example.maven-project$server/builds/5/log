@@ -1,0 +1,46 @@
+[INFO] 
+[INFO] ------------------< com.example.maven-project:server >------------------
+[INFO] Building Server 1.0-SNAPSHOT                                       [2/3]
+[INFO]   from server/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ server ---
+[INFO] Deleting /var/jenkins_home/jobs/mavenProject01/workspace/server/target
+[INFO] 
+[INFO] --- resources:2.5:resources (default-resources) @ server ---
+[debug] execute contextualize
+[INFO] Using 'utf-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /var/jenkins_home/jobs/mavenProject01/workspace/server/src/main/resources
+[INFO] 
+[INFO] --- compiler:2.3.2:compile (default-compile) @ server ---
+[INFO] Compiling 1 source file to /var/jenkins_home/jobs/mavenProject01/workspace/server/target/classes
+[INFO] 
+[INFO] --- resources:2.5:testResources (default-testResources) @ server ---
+[debug] execute contextualize
+[INFO] Using 'utf-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /var/jenkins_home/jobs/mavenProject01/workspace/server/src/test/resources
+[INFO] 
+[INFO] --- compiler:2.3.2:testCompile (default-testCompile) @ server ---
+[INFO] Compiling 1 source file to /var/jenkins_home/jobs/mavenProject01/workspace/server/target/test-classes
+[INFO] 
+[INFO] --- surefire:2.11:test (default-test) @ server ---
+[INFO] Surefire report directory: /var/jenkins_home/jobs/mavenProject01/workspace/server/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+Running com.example.TestGreeter
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.254 sec
+
+Results :
+
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+
+[JENKINS] Recording test results
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ server ---
+[INFO] Building jar: /var/jenkins_home/jobs/mavenProject01/workspace/server/target/server.jar
+[INFO] 
+[INFO] --- install:3.1.2:install (default-install) @ server ---
+[INFO] Installing /var/jenkins_home/jobs/mavenProject01/workspace/server/pom.xml to /var/jenkins_home/.m2/repository/com/example/maven-project/server/1.0-SNAPSHOT/server-1.0-SNAPSHOT.pom
+[INFO] Installing /var/jenkins_home/jobs/mavenProject01/workspace/server/target/server.jar to /var/jenkins_home/.m2/repository/com/example/maven-project/server/1.0-SNAPSHOT/server-1.0-SNAPSHOT.jar

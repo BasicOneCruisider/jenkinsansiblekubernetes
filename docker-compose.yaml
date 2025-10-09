@@ -5,18 +5,46 @@ services:
     image: mon-jenkins-avec-git-maven-java
     container_name: jenkins
     ports:
-      - "8080:8080"
-      - "50000:50000"
+      - "127.0.0.1:8080:8080"
     volumes:
       - jenkins_home:/var/jenkins_home
       - ./data/plugins:/var/jenkins_home/plugins
       - ./data/jobs:/var/jenkins_home/jobs
       - ./data/logs:/var/jenkins_home/logs
-      - //./pipe/docker_engine://./pipe/docker_engine
-    restart: always
+    restart: unless-stopped
     environment:
       - JAVA_OPTS=-Xmx2048m
       - TZ=Europe/Paris
+      - DOCKER_HOST=tcp://docker-proxy:2375
+    depends_on:
+      - docker-proxy
+    networks:
+      - jenkins
+
+  docker-proxy:
+    image: tecnativa/docker-socket-proxy
+    container_name: docker-proxy
+    environment:
+      - CONTAINERS=1
+      - IMAGES=1
+      - AUTH=1
+      - PING=1
+      - VERSION=1
+      - BUILD=1
+      - COMMIT=1
+      - EXEC=0
+      - NETWORKS=1
+      - VOLUMES=1
+    volumes:
+      - //./pipe/docker_engine://./pipe/docker_engine
+    ports:
+      - "2375:2375"
+    networks:
+      - jenkins
+
+networks:
+  jenkins:
+    driver: bridge
 
 volumes:
   jenkins_home:

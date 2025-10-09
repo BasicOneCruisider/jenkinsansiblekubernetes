@@ -1,9 +1,0 @@
-commit f76bd48e8599e4fc71307e3490e71495074c0661
-tree bed1712d381c6bf894e2553ff3dbcc69d22a26e5
-parent 18ced966480159609674983e21ee18c1ceca0ce3
-author BasicOne <Ntahimperafrancis@gmail.com> 2025-09-21 00:26:22 +0200
-committer GitHub <noreply@github.com> 2025-09-21 00:26:22 +0200
-
-    Update3 pom.xml
-
-:100644 100644 a75d3674fa18fc9f87947813db94a985687f14d7 1426f1681ec5bac0fea0d81d1cee2deebd44f8b3 M	pom.xml

@@ -1,3 +1,17 @@
-data/jobs/
-data/logs/
-data/plugins/
+# Ignore tout le dossier data et son contenu
+data/
+data/*
+data/**/*
+
+# Ignore les volumes Docker
+jenkins_home/
+
+# Ignore les fichiers de configuration Jenkins sensibles
+secrets/
+
+# Ignore les logs
+*.log
+
+# Ignore les fichiers temporaires
+.tmp/
+temp/

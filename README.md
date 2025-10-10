@@ -1,1 +1,1 @@
-<img width="1237" height="643" alt="Course-DevOps-Project-1-CI-CD-with-Git-Jenkins-Ansible-Kubernetes-Udemy-10-10-2025_03_52_PM" src="https://github.com/user-attachments/assets/b4a44b47-8ed5-4093-b0eb-483dd238ac02" />
+
